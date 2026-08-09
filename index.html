@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aqua Market — Buy, Sell & Trade Ornamental Fish in Bohol</title>
+<meta name="description" content="Aqua Market is Bohol's marketplace for ornamental and pet fish — buy, sell, and trade bettas, koi, arowana, discus, and more with local breeders and hobbyists.">
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="Aqua Market logo" class="brand-logo">
+      <span class="brand-name">Aqua Market</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="sell.html">Sell &amp; Trade</a>
+      <a href="how-it-works.html">How It Works</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="reservationsBtn" aria-label="My reservations">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+        <span class="badge" id="reservationsBadge">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile nav -->
+<div class="scrim" id="scrim"></div>
+<nav class="mobile-nav" id="mobileNav">
+  <button class="icon-btn mobile-nav-close" id="mobileNavClose" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  <a href="index.html">Home</a>
+  <a href="marketplace.html">Marketplace</a>
+  <a href="sell.html">Sell &amp; Trade</a>
+  <a href="how-it-works.html">How It Works</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-media">
+    <img class="hero-img" src="assets/images/hero-banner.jpg" alt="A vivid orange fancy goldfish swimming over a coral reef">
+    <div class="hero-caustics"></div>
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="container hero-content">
+    <p class="hero-eyebrow" data-hero-in="eyebrow">Discover rare and vibrant ornamental fish from trusted local breeders and hobbyists. buy, sell, or trade with a community that shares your passion for the aquarium hobby.</p>
+    <h1 class="hero-title" data-hero-in="title">
+      <span class="line solid">AQUA</span>
+      <span class="line outline">MARKET</span>
+    </h1>
+    <div class="hero-cta" data-hero-in="cta">
+      <a href="marketplace.html" class="btn btn-primary">Browse Marketplace</a>
+    </div>
+    <p class="hero-support" data-hero-in="support">From bettas to koi, arowana to angelfish, you can find your next centerpiece, or list one of your own in minutes.</p>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats-strip" id="afterHero">
+  <div class="container stats-grid">
+    <div data-reveal>
+      <div class="stat-num" data-count="500" data-suffix="+">0</div>
+      <div class="stat-label">Species Catalogued</div>
+    </div>
+    <div data-reveal>
+      <div class="stat-num" data-count="300" data-suffix="+">0</div>
+      <div class="stat-label">Active Traders</div>
+    </div>
+    <div data-reveal>
+      <div class="stat-num" data-count="98" data-suffix="%">0</div>
+      <div class="stat-label">Positive Trade Rate</div>
+    </div>
+    <div data-reveal>
+      <div class="stat-num" data-count="7" data-suffix="">0</div>
+      <div class="stat-label">Bohol Towns Served</div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured listings -->
+<section class="section">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <div class="heading-block">
+        <span class="eyebrow">New in the Tank</span>
+        <h2 class="section-title">Handpicked fish, listed this week</h2>
+        <p class="section-sub">A sample of what's currently on the marketplace, mixed straight from local breeders' listings.</p>
+      </div>
+      <a href="marketplace.html" class="section-link">View full marketplace →</a>
+    </div>
+    <div class="fish-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
+<!-- Trust -->
+<section class="section">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <div class="heading-block">
+        <span class="eyebrow">Built for the Hobby</span>
+        <h2 class="section-title">Why fishkeepers choose Aqua Market</h2>
+      </div>
+    </div>
+    <div class="trust-grid" data-reveal-group>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Verified Sellers</h3>
+        <p>Every listing shows a real seller name and town, so you always know who you're dealing with.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-9.7-8.8C.6 8.8 2 5 5.6 5c2 0 3.4 1.1 4.4 2.6C11 6.1 12.4 5 14.4 5 18 5 19.4 8.8 17.7 12.2 14.9 16.6 12 21 12 21z"/></svg></div>
+        <h3>Honest Health Notes</h3>
+        <p>Sellers are encouraged to disclose feeding habits and quarantine history on every listing.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <h3>Local &amp; Convenient</h3>
+        <p>Meet up or arrange local delivery across Tagbilaran City, Panglao, and nearby towns.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.6"/><path d="M15.7 14.2c2.6.5 4.3 2.5 4.3 5.3"/></svg></div>
+        <h3>Community Driven</h3>
+        <p>Built for Bohol's growing circle of fishkeepers, breeders, and first-time hobbyists alike.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section section-foam">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <div class="heading-block">
+        <span class="eyebrow">From the Community</span>
+        <h2 class="section-title">Trades and tanks people are proud of</h2>
+      </div>
+    </div>
+    <div class="testi-grid" data-reveal-group>
+      <div class="testi-card">
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+        </div>
+        <p class="testi-quote">"Found my Kohaku koi within a week of listing what I was looking for. The seller even walked me through pond acclimation."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">R</div>
+          <div><div class="testi-name">Rico M.</div><div class="testi-loc">Panglao</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+        </div>
+        <p class="testi-quote">"Traded my extra guppies for a beautiful halfmoon betta. So much easier than I expected. I didn't even have to worry about no cash even changed hands."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">A</div>
+          <div><div class="testi-name">Angel S.</div><div class="testi-loc">Tagbilaran City</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8L6 21l1.6-7L2.2 9.2l7.1-.6z"/></svg>
+        </div>
+        <p class="testi-quote">"As a small breeder, this platform helped me reach serious hobbyists instead of just casual buyers. My ranchu pairs sell out fast now."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">L</div>
+          <div><div class="testi-name">Mrs. Santos</div><div class="testi-loc">Loon</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA band -->
+<section class="cta-band">
+  <div class="container">
+    <h2 data-reveal>Ready to find your next fish?</h2>
+    <p data-reveal>Join the growing circle of Bohol hobbyists buying, selling, and trading on Aqua Market.</p>
+    <div class="cta-band-actions" data-reveal>
+      <a href="marketplace.html" class="btn btn-koi">Browse Marketplace</a>
+      <a href="sell.html" class="btn btn-ghost-light">List Your Fish</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="Aqua Market logo" class="footer-logo">
+          <span class="footer-brand-name">Aqua Market</span>
+        </div>
+        <p class="footer-tagline">Bohol's marketplace for ornamental and pet fish buy, sell, and trade with a community that shares your passion.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.7-1.6h1.5V3.2C15.9 3.1 14.8 3 13.6 3c-2.6 0-4.3 1.6-4.3 4.4V9.8H6.6V13h2.7v8h4.2z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Messenger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.2 0-2.4-.3-3.4-.8L3 21l1.8-5A8.4 8.4 0 0 1 3.5 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Marketplace</h4>
+        <a href="marketplace.html">Browse All Fish</a>
+        <a href="marketplace.html?type=sale">For Sale</a>
+        <a href="marketplace.html?type=trade">For Trade</a>
+        <a href="sell.html">List a Fish</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="index.html#afterHero">Our Community</a>
+        <a href="sell.html">Sell With Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Stay in the Loop</h4>
+        <p style="font-size:0.85rem; margin-bottom:12px;">New listings and care tips, twice a month.</p>
+        <form class="footer-newsletter" id="newsletterForm">
+          <input type="email" placeholder="you@email.com" aria-label="Email address">
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aqua Market. Made for Bohol's fishkeeping community. Fish photography via Pexels contributors.</span>
+      <div><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- Quick view modal -->
+<div class="modal-overlay" id="quickViewOverlay">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" data-action="close-modal" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <div id="quickViewInfo">
+      <div class="quick-view-media"><img id="qvImage" src="" alt=""></div>
+      <div class="quick-view-body">
+        <h3 id="qvName"></h3>
+        <p class="sci-name" id="qvSpecies"></p>
+        <div class="quick-view-meta">
+          <div>Seller<strong id="qvSeller"></strong></div>
+          <div>Location<strong id="qvLocation"></strong></div>
+          <div>Listing<strong id="qvType"></strong></div>
+        </div>
+        <p class="quick-view-desc" id="qvDescription"></p>
+        <p class="quick-view-price" id="qvPrice"></p>
+        <button class="btn btn-koi btn-block" id="qvActionBtn">Reserve This Fish</button>
+      </div>
+    </div>
+    <div id="quickViewForm" style="display:none;">
+      <div class="quick-view-body">
+        <h3 id="qvFormTitle"></h3>
+        <p style="margin-bottom:20px; font-size:0.92rem;" id="qvFormSub"></p>
+        <div class="modal-form-group">
+          <label for="qvBuyerName">Your name</label>
+          <input class="form-control" id="qvBuyerName" type="text" placeholder="Juan Dela Cruz">
+        </div>
+        <div class="modal-form-group">
+          <label for="qvBuyerContact">Contact (email or phone)</label>
+          <input class="form-control" id="qvBuyerContact" type="text" placeholder="juan@email.com">
+        </div>
+        <div class="modal-form-group" id="qvOfferGroup" style="display:none;">
+          <label for="qvOffer">What would you like to offer?</label>
+          <textarea class="form-control" id="qvOffer" rows="3" placeholder="Describe the fish, plants, or gear you're offering"></textarea>
+        </div>
+        <div class="modal-form-group">
+          <label for="qvNote">Note to seller (optional)</label>
+          <textarea class="form-control" id="qvNote" rows="2" placeholder="Preferred pickup time, questions, etc."></textarea>
+        </div>
+        <button class="btn btn-koi btn-block" id="qvSubmitBtn">Send Request</button>
+      </div>
+    </div>
+    <div id="quickViewSuccess" style="display:none;">
+      <div class="quick-view-body" style="text-align:center; padding-top:56px; padding-bottom:56px;">
+        <div class="sell-success-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l6 6L20 6"/></svg>
+        </div>
+        <h3 id="qvSuccessTitle">Request sent!</h3>
+        <p id="qvSuccessSub" style="margin-top:8px;"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Reservations drawer -->
+<div class="drawer-overlay" id="drawerOverlay">
+  <div class="drawer">
+    <div class="drawer-header">
+      <h3>My Reservations</h3>
+      <button class="icon-btn" data-action="close-drawer" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer">
+      <p class="drawer-note">These are requests only no payment is collected here. Sellers will contact you directly to confirm and arrange pickup or delivery.</p>
+      <a href="marketplace.html" class="btn btn-outline btn-block" data-action="close-drawer">Continue Browsing</a>
+    </div>
+  </div>
+</div>
+
+<!-- Toasts -->
+<div class="toast-stack" id="toastStack"></div>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
